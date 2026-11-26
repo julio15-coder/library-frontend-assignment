@@ -1,0 +1,863 @@
+{
+  "info": {
+    "_postman_id": "4fde67df-ee89-420e-a45e-ceca42517a8a",
+    "name": "Quiz 1",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "58478558",
+    "_collection_link": "https://go.postman.co/collection/58478558-4fde67df-ee89-420e-a45e-ceca42517a8a?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Quiz_27339",
+      "item": [
+        {
+          "name": "CRUD",
+          "item": [
+            {
+              "name": "Bonus workload",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8081/api/doctors/workload?start=2026-10-01&end=2026-10-31",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "doctors",
+                    "workload"
+                  ],
+                  "query": [
+                    {
+                      "key": "start",
+                      "value": "2026-10-01"
+                    },
+                    {
+                      "key": "end",
+                      "value": "2026-10-31"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Doctor",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8081/api/doctor/all",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "doctor",
+                    "all"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Appointment",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8081/api/appointment/all",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "appointment",
+                    "all"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Specialization",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8081/api/specialization/all",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "specialization",
+                    "all"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "A1",
+              "request": {
+                "method": "PUT",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8081/api/doctors/c6353adb-8198-434b-bacf-4f5102b233fb/specializations/eda161c5-f535-4107-8945-0b5f5b75ee51",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "doctors",
+                    "c6353adb-8198-434b-bacf-4f5102b233fb",
+                    "specializations",
+                    "eda161c5-f535-4107-8945-0b5f5b75ee51"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "A2",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8081/api/doctors/c6353adb-8198-434b-bacf-4f5102b233fb/specializations/eda161c5-f535-4107-8945-0b5f5b75ee51",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "doctors",
+                    "c6353adb-8198-434b-bacf-4f5102b233fb",
+                    "specializations",
+                    "eda161c5-f535-4107-8945-0b5f5b75ee51"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "A3",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8081/api/offices/free",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "offices",
+                    "free"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "A4",
+              "request": {
+                "method": "PATCH",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8081/api/doctors/c6353adb-8198-434b-bacf-4f5102b233fb/office?officeNumber=104",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "doctors",
+                    "c6353adb-8198-434b-bacf-4f5102b233fb",
+                    "office"
+                  ],
+                  "query": [
+                    {
+                      "key": "officeNumber",
+                      "value": "104"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "B1 test 1",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"date\": \"2026-10-01\",\r\n  \"reason\": \"Check-up\",\r\n  \"patient\": { \"id\": \"8ec4fc64-4b07-45e3-820a-9a8c0ae42c2d\" },\r\n  \"doctor\": { \"id\": \"3aa843ef-bc4f-4fe4-81fd-f431d1020d15\" }\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8081/api/appointments/save",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "appointments",
+                    "save"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "B1 test 2",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"date\": \"2026-10-21\",\r\n  \"reason\": \"Check-up\",\r\n  \"status\": \"COMPLETED\",\r\n  \"patient\": { \"id\": \"8ec4fc64-4b07-45e3-820a-9a8c0ae42c2d\" },\r\n  \"doctor\": { \"id\": \"3aa843ef-bc4f-4fe4-81fd-f431d1020d15\" }\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8081/api/appointments/save",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "appointments",
+                    "save"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "B2 confirm",
+              "request": {
+                "method": "PATCH",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8081/api/appointments/825c6a8b-195b-4aab-8e3b-0d89315a4968/status?status=CONFIRMED",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "appointments",
+                    "825c6a8b-195b-4aab-8e3b-0d89315a4968",
+                    "status"
+                  ],
+                  "query": [
+                    {
+                      "key": "status",
+                      "value": "CONFIRMED"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "B2 complete",
+              "request": {
+                "method": "PATCH",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8081/api/appointments/825c6a8b-195b-4aab-8e3b-0d89315a4968/status?status=COMPLETED",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "appointments",
+                    "825c6a8b-195b-4aab-8e3b-0d89315a4968",
+                    "status"
+                  ],
+                  "query": [
+                    {
+                      "key": "status",
+                      "value": "COMPLETED"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "B2 invalid",
+              "request": {
+                "method": "PATCH",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8081/api/appointments/825c6a8b-195b-4aab-8e3b-0d89315a4968/status?status=SCHEDULED",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "appointments",
+                    "825c6a8b-195b-4aab-8e3b-0d89315a4968",
+                    "status"
+                  ],
+                  "query": [
+                    {
+                      "key": "status",
+                      "value": "SCHEDULED"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "B2 not found",
+              "request": {
+                "method": "PATCH",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8081/api/appointments/825c6a8b-195b-4aab-8e3b-0d89315a4222/status?status=CONFIRMED",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "appointments",
+                    "825c6a8b-195b-4aab-8e3b-0d89315a4222",
+                    "status"
+                  ],
+                  "query": [
+                    {
+                      "key": "status",
+                      "value": "CONFIRMED"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "B3 ok",
+              "request": {
+                "method": "PATCH",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8081/api/appointments/b909e3e0-996f-4f9a-9cf2-9e2e57530e13/reschedule?newDate=2026-10-30",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "appointments",
+                    "b909e3e0-996f-4f9a-9cf2-9e2e57530e13",
+                    "reschedule"
+                  ],
+                  "query": [
+                    {
+                      "key": "newDate",
+                      "value": "2026-10-30"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "B3 booked",
+              "request": {
+                "method": "PATCH",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8081/api/appointments/b909e3e0-996f-4f9a-9cf2-9e2e57530e13/reschedule?newDate=2026-11-03",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "appointments",
+                    "b909e3e0-996f-4f9a-9cf2-9e2e57530e13",
+                    "reschedule"
+                  ],
+                  "query": [
+                    {
+                      "key": "newDate",
+                      "value": "2026-11-03"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "B3  past",
+              "request": {
+                "method": "PATCH",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8081/api/appointments/b909e3e0-996f-4f9a-9cf2-9e2e57530e13/reschedule?newDate=2026-10-01",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "appointments",
+                    "b909e3e0-996f-4f9a-9cf2-9e2e57530e13",
+                    "reschedule"
+                  ],
+                  "query": [
+                    {
+                      "key": "newDate",
+                      "value": "2026-10-01"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "B3 completed",
+              "request": {
+                "method": "PATCH",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8081/api/appointments/825c6a8b-195b-4aab-8e3b-0d89315a4968/reschedule?newDate=2026-10-30",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "appointments",
+                    "825c6a8b-195b-4aab-8e3b-0d89315a4968",
+                    "reschedule"
+                  ],
+                  "query": [
+                    {
+                      "key": "newDate",
+                      "value": "2026-10-30"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "B3 not found",
+              "request": {
+                "method": "PATCH",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8081/api/appointments/825c6a8b-195b-4aab-8e3b-0d89315a4977/reschedule?newDate=2026-10-30",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "appointments",
+                    "825c6a8b-195b-4aab-8e3b-0d89315a4977",
+                    "reschedule"
+                  ],
+                  "query": [
+                    {
+                      "key": "newDate",
+                      "value": "2026-10-30"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "C1",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"medicineName\": \"Amoxicillin\",\r\n  \"dosage\": \"1 tablet, 3 times a day\",\r\n  \"durationDays\": 7\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8081/api/prescriptions/save?appointmentId=fd6287a0-575c-422e-a7b4-428745f902b6",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "prescriptions",
+                    "save"
+                  ],
+                  "query": [
+                    {
+                      "key": "appointmentId",
+                      "value": "fd6287a0-575c-422e-a7b4-428745f902b6"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "C2",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8081/api/prescriptions/appointment/fd6287a0-575c-422e-a7b4-428745f902b6",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "prescriptions",
+                    "appointment",
+                    "fd6287a0-575c-422e-a7b4-428745f902b6"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "C3",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8081/api/prescriptions/patient/SS1003",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "prescriptions",
+                    "patient",
+                    "SS1003"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "C4 update",
+              "request": {
+                "method": "PUT",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\"medicineName\":\"Amoxicillin\",\"dosage\":\"2 tablets, 2 times a day\",\"durationDays\":5}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8081/api/prescriptions/update/b6a0e8cf-2a70-458f-81f5-5d93a89c563a",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "prescriptions",
+                    "update",
+                    "b6a0e8cf-2a70-458f-81f5-5d93a89c563a"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "C4 protect",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8081/api/appointments/delete/fd6287a0-575c-422e-a7b4-428745f902b6",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "appointments",
+                    "delete",
+                    "fd6287a0-575c-422e-a7b4-428745f902b6"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "C4 delete",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8081/api/prescriptions/delete/b6a0e8cf-2a70-458f-81f5-5d93a89c563a",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "prescriptions",
+                    "delete",
+                    "b6a0e8cf-2a70-458f-81f5-5d93a89c563a"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Testing",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": ""
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "D1",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8081/api/doctors/3aa843ef-bc4f-4fe4-81fd-f431d1020d15/agenda?date=2026-10-20",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "doctors",
+                    "3aa843ef-bc4f-4fe4-81fd-f431d1020d15",
+                    "agenda"
+                  ],
+                  "query": [
+                    {
+                      "key": "date",
+                      "value": "2026-10-20"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "D1 404",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8081/api/doctors/3aa843ef-bc4f-4fe4-81fd-f431d1020d16/agenda?date=2026-10-20",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "doctors",
+                    "3aa843ef-bc4f-4fe4-81fd-f431d1020d16",
+                    "agenda"
+                  ],
+                  "query": [
+                    {
+                      "key": "date",
+                      "value": "2026-10-20"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "D2",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8081/api/patients/SS1001/upcoming",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "patients",
+                    "SS1001",
+                    "upcoming"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "D2 404",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8081/api/patients/SS9990/upcoming",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "patients",
+                    "SS9990",
+                    "upcoming"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "D3 (1)",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8081/api/doctors/search?name=gis",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "doctors",
+                    "search"
+                  ],
+                  "query": [
+                    {
+                      "key": "name",
+                      "value": "gis"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "D3 (2)",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8081/api/doctors/search?name=UWA",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "doctors",
+                    "search"
+                  ],
+                  "query": [
+                    {
+                      "key": "name",
+                      "value": "UWA"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "D4",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8081/api/dashboard/summary",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "dashboard",
+                    "summary"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
