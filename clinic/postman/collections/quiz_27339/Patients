@@ -1,0 +1,21 @@
+$kind: http-request
+name: http://localhost:8081/api/patient/by-last-name
+description: ""
+url: http://localhost:8081/api/patient/all
+method: GET
+body:
+  type: json
+  content: "{\r
+
+    \  \"date\": \"2026-11-18\",\r
+
+    \  \"reason\": \"Annual cardiac review\",\r
+
+    \  \"status\": \"COMPLETED\",\r
+
+    \  \"patient\": { \"id\": \"8ec4fc64-4b07-45e3-820a-9a8c0ae42c2d\" },\r
+
+    \  \"doctor\": { \"id\": \"c6353adb-8198-434b-bacf-4f5102b233fb\" }\r
+
+    }"
+order: 1791454200915

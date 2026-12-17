@@ -1,0 +1,6 @@
+$kind: collection
+auth:
+  - id: 99ba4ead-b539-4836-8c56-aa8f08518412
+    type: apikey
+    name: API Key
+order: 3447764050509823

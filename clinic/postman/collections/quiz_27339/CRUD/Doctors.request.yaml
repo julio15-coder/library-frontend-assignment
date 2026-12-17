@@ -1,0 +1,5 @@
+$kind: http-request
+description: ""
+url: http://localhost:8081/api/doctor/all
+method: GET
+order: 3136225356925888

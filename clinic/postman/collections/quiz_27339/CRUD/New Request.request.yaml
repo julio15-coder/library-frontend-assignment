@@ -1,0 +1,4 @@
+$kind: http-request
+url: http://localhost:8081/api/appointment/all
+method: GET
+order: 1791454458160

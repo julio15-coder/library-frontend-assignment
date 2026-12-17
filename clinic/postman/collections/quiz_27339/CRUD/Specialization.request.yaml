@@ -1,0 +1,5 @@
+$kind: http-request
+description: ""
+url: http://localhost:8081/api/specialization/all
+method: GET
+order: 3483063023771412
